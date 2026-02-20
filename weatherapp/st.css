@@ -1,0 +1,75 @@
+  body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-image:url("https://static.vecteezy.com/system/resources/thumbnails/057/422/750/small_2x/a-bright-sky-with-sunlight-and-fluffy-clouds-evoking-a-serene-and-uplifting-atmosphere-photo.jpeg");
+            background-size:cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        #input-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 15px;
+            font-size:30px;
+
+        }
+
+        input {
+            padding: 10px;
+            margin-bottom: 15px;
+            width: 200px;
+            border: 1px solid #fff; 
+            border-radius: 20px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 15px;
+            font-size: 16px;
+            margin-top:20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+        .info {
+            text-align: center;
+            background-color: skyblue;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+            display: none;
+            flex-direction: column;
+
+        }
+
+        .info-title {
+            color: #333; 
+            margin-bottom: 20px;
+        }
+
+        .info-data {
+            margin: 8px 0;
+            color: #555; 
+            font-size: 20px;
+        }
